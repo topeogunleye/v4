@@ -127,6 +127,26 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
+    id: 'cci-discipleship-quiz',
+    title: 'CCI Discipleship Quiz: offline-first study app',
+    kicker: 'Education · PWA · iOS & Android',
+    problem:
+      'Learners studying discipleship curricula on mobile needed flashcards and quizzes that keep working without an internet connection or an account.',
+    did: [
+      'Built an offline-first web app with bundled lesson decks, a service worker, and local progress storage so core study works with zero connectivity.',
+      'Structured multiple curricula (core curriculum, 12-episode Plug Podcast edition, and Discipleship Nationals) with timestamped YouTube links and ESV Scripture references.',
+      'Packaged the same bundle for iPhone and Android using Capacitor with GitHub Actions CI building native artifacts.',
+      'Deployed on Cloudflare Pages + Functions with Supabase, strict CSP and Permissions-Policy headers, and clean search-indexing controls.',
+    ],
+    result:
+      'Live on Cloudflare Pages with offline guest study out of the box and native iOS/Android shells synced from the same codebase.',
+    tags: ['JavaScript', 'PWA', 'Capacitor', 'Cloudflare Pages', 'Supabase'],
+    links: [
+      { label: 'Live app', url: 'https://cci-discipleship-quiz.pages.dev/' },
+      { label: 'Repo', url: 'https://github.com/topeogunleye/cci-discipleship-quiz-1' },
+    ],
+  },
+  {
     id: 'animated',
     title: 'Animated: algorithms you can watch',
     kicker: 'Education · Browser',
@@ -195,6 +215,13 @@ export const archive: Project[] = [
     tags: ['TypeScript', 'React', 'Vite', 'Vitest'],
     github: 'https://github.com/topeogunleye/paysplit-web-demo',
     live: 'https://paysplit-web.vercel.app',
+  },
+  {
+    title: 'CCI Discipleship Quiz',
+    description: 'Offline-first flashcards and quiz PWA packaged for iOS and Android with Capacitor on Cloudflare Pages.',
+    tags: ['JavaScript', 'PWA', 'Capacitor', 'Cloudflare Pages', 'Supabase'],
+    github: 'https://github.com/topeogunleye/cci-discipleship-quiz-1',
+    live: 'https://cci-discipleship-quiz.pages.dev/',
   },
   {
     title: 'Animated',
