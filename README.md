@@ -1,7 +1,7 @@
 # Temitope Ogunleye · portfolio
 
 Personal site for Temitope Ogunleye, a full-stack engineer (fintech) in Lagos.
-Live at https://topeloba.netlify.app
+Live at https://topeleye.netlify.app
 
 The layout takes cues from [Brittany Chiang's](https://brittanychiang.com/) portfolio (sticky left column, scroll-spy nav, hover-dimmed lists, cursor glow) and the case-study structure of [David John's](https://davidjohn.futurdevs.com/) site (problem, what I did, result; how I work; FAQ).
 

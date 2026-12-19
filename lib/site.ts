@@ -4,7 +4,7 @@ export const site = {
   title: 'Full-stack Engineer (Fintech)',
   tagline:
     'I build secure, reliable money-moving systems: ledgers, identity checks and payments APIs in TypeScript.',
-  url: 'https://topeloba.netlify.app',
+  url: 'https://topeleye.netlify.app',
   email: 'topeogunleye1@gmail.com',
   location: 'Lagos, Nigeria (GMT+1)',
   resume: '/resume.pdf',
