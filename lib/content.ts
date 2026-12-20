@@ -27,13 +27,20 @@ export type Job = {
 
 export const jobs: Job[] = [
   {
-    // TODO(tope): confirm exact job title and date range for Microverse.
-    title: 'Technical Mentor',
+    title: 'Technical Support Engineer',
+    company: 'SJA Pathway',
+    range: 'Jun — Sep 2025',
+    summary:
+      'Built full-stack web apps in JavaScript, React, Redux, PostgreSQL and Ruby on Rails, authored technical guides on software engineering, DevOps and database management, and mentored junior developers through code reviews and workshops.',
+    tags: ['JavaScript', 'React', 'PostgreSQL', 'Ruby on Rails', 'Documentation'],
+  },
+  {
+    title: 'Technical Support Engineer',
     company: 'Microverse',
     url: 'https://github.com/microverseinc',
-    range: 'Mentorship', // TODO(tope): replace with real dates, e.g. '2022 — 2023'
+    range: 'Mar 2022 — May 2024',
     summary:
-      'Supported more than 1,000 students in resolving coding errors and understanding technical concepts, using GitHub and Slack for timely reviews and answers. Worked with developers from across the world on projects in JavaScript, React, Redux and Rails.',
+      'Conducted 50+ code reviews per week across React, Ruby on Rails and UI code, upholding source code quality standards and supporting more than 1,000 international developers in resolving errors via GitHub and Slack.',
     tags: ['JavaScript', 'React', 'Redux', 'Ruby on Rails', 'Code review'],
   },
   {
